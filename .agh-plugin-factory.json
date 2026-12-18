@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-see-now",
+  "version": "0.4.2",
+  "canonicalId": "npm:dsh-see-now@0.4.2",
+  "originRepo": "SAOS-3624/dsh-see-now",
+  "sourceDigest": "sha256:13da084782ed18163da8e49b3e19b4eaed2d0358571c9b35849e65f406e18649",
+  "candidateDigest": "sha256:b247009b52c0a4ce306f8cbf87c3b6cd77bb33e90cccd04a789cfad3127447a4",
+  "updatedAt": "2026-12-18T22:50:31.906Z"
+}

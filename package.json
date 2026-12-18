@@ -1,0 +1,59 @@
+{
+  "name": "agh-see-now",
+  "version": "0.4.2",
+  "description": "让 AI 实时看见屏幕或摄像头：按画面变化挑帧，只把变了的那些帧拼成一张图。",
+  "keywords": [
+    "agnes-plugin",
+    "screen-capture",
+    "vision",
+    "ffmpeg",
+    "realtime",
+    "token-efficient",
+    "multimodal"
+  ],
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "vendor",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "实时看屏",
+          "summary": "按画面变化挑帧并拼成一张图，让模型只花很少的 token 就能持续看屏幕或摄像头。",
+          "description": "see_now 用 ffmpeg 采集屏幕、摄像头或本地视频，按帧间变化打分，只留下画面真的变了的帧，再按档位拼成一张拼图 PNG 写到本机目录并返回帧清单。支持 watch（阻塞到攒够一张）、peek、status、stop 与 help 五个动作，以及 low/normal/high 三档清晰度。缺少 ffmpeg、没有显示服务或权限不足时返回可读的修复步骤。"
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "实时看屏",
+      "summary": "按画面变化挑帧并拼成一张图，让模型持续看屏幕或摄像头。",
+      "description": "see_now 采集屏幕/摄像头/本地视频，按帧间变化挑帧并拼成一张拼图 PNG，返回帧清单与本机文件路径。"
+    }
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SAOS-3624/dsh-see-now.git"
+  },
+  "homepage": "https://github.com/SAOS-3624/dsh-see-now#readme"
+}
